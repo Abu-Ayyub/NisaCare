@@ -39,6 +39,10 @@ import hijab_illustration from './hijab_illustration.svg'
 import Neurologist from './Neurologist.svg'
 import Pediatricians from './Pediatricians.svg'
 import nisacareLogo from './nisacare-logo (2).svg'
+import nisacare_background from './nisacare_background.png'
+import Dermatologist1 from './Dermatologist1.svg'
+import Pediatricians1 from './Pediatricians1.svg'
+import background from './background.png'
 
 
 export const assets = {
@@ -62,8 +66,17 @@ export const assets = {
     pic1,
     hijab_illustration,
     banner_img,
-    banner_img2
+    banner_img2,
+    nisacare_background,
+    Dermatologist1,
+    Pediatricians1,
+    background
 }
+
+
+
+
+
 
 export const specialityData = [
     {
@@ -76,11 +89,11 @@ export const specialityData = [
     },
     {
         speciality: 'Dermatologist',
-        image: Dermatologist
+        image: Dermatologist1
     },
     {
         speciality: 'Pediatricians',
-        image: Pediatricians
+        image: Pediatricians1
     },
     {
         speciality: 'Neurologist',
